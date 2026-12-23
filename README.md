@@ -14,6 +14,4 @@ https://tozanuf.github.io/shingoism/
 - `index.html` / `style.css` / `app.js` … 画面と動き
 - `data/phrases.txt` … 一言のテキスト。ひらがなで1行1文。クリックされた文字を先頭に持つ行の中からランダムで表示される。行を足せば候補が増える
 - `images/` … 人物の画像フォルダ。ランダムで1枚選ばれる
-- `images/manifest.json` … 画像ファイル名の一覧。画像を追加したら、ここにもファイル名を足す
-
-いま入っている `images/person-*.svg` は仮の人物イラスト。本物の画像に差し替えてOK。
+- `images/manifest.json` … 画像ファイル名の一覧（`shingo-1.jpg` のように拡張子まで書く。拡張子なしは `.jpg` として扱われる）。画像を追加したら、ここにもファイル名を足す

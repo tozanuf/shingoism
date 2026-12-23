@@ -49,7 +49,12 @@ function loadImages() {
         if (!res.ok) throw new Error("manifest.json が読み込めませんでした");
         return res.json();
       })
-      .then((list) => list.map((name) => "images/" + name));
+      .then((list) =>
+        list.map((name) =>
+          // 拡張子が書かれていなければ .jpg として扱う
+          "images/" + (/\.[a-z0-9]+$/i.test(name) ? name : name + ".jpg")
+        )
+      );
   }
   return imagesPromise;
 }
