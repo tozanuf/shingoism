@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  background: #fff8ec;
+  color: #33302a;
+}
+
+main {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+}
+
+h1 {
+  margin: 8px 0 4px;
+  text-align: center;
+  font-size: 2rem;
+  letter-spacing: 0.08em;
+}
+
+.lead {
+  margin: 0 0 20px;
+  text-align: center;
+  color: #7a7264;
+}
+
+/* 五十音表：あいうえお の5列 */
+.gojuon {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+}
+
+.kana {
+  aspect-ratio: 1;
+  border: 2px solid #f0dfC0;
+  border-radius: 16px;
+  background: #ffffff;
+  font-size: clamp(1.4rem, 7vw, 2rem);
+  font-family: inherit;
+  color: inherit;
+  cursor: pointer;
+  transition: transform 0.08s ease, background 0.08s ease;
+}
+
+.kana:hover,
+.kana:focus-visible {
+  background: #ffe9bd;
+}
+
+.kana:active {
+  transform: scale(0.94);
+}
+
+.kana.empty {
+  border: none;
+  background: transparent;
+  cursor: default;
+}
+
+/* 人物ページ */
+.person {
+  text-align: center;
+}
+
+.person-button {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.person-button img {
+  display: block;
+  width: 100%;
+  max-height: 72vh;
+  object-fit: contain;
+  border-radius: 24px;
+}
+
+/* 吹き出し */
+.bubble {
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  max-width: 86%;
+  padding: 14px 20px;
+  background: #ffffff;
+  border: 3px solid #33302a;
+  border-radius: 24px;
+  font-size: clamp(1.15rem, 5.5vw, 1.6rem);
+  line-height: 1.5;
+  text-align: center;
+  z-index: 1;
+}
+
+.bubble::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -16px;
+  transform: translateX(-50%);
+  border: 8px solid transparent;
+  border-top: 12px solid #33302a;
+  border-bottom: none;
+}
+
+.hint {
+  color: #7a7264;
+  font-size: 0.95rem;
+}

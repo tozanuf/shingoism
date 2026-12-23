@@ -4,9 +4,27 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>shingoism</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello World</h1>
-  <p>shingoism はじまるよ。</p>
+  <main>
+    <!-- トップページ：五十音表 -->
+    <section id="top" aria-label="五十音表">
+      <h1>shingoism</h1>
+      <p class="lead">ひらがなを おしてみて</p>
+      <div id="gojuon" class="gojuon"></div>
+    </section>
+
+    <!-- 人物ページ：画像タップでトップへ戻る -->
+    <section id="person" class="person" hidden aria-label="人物">
+      <button id="person-button" class="person-button" type="button" aria-label="トップページに戻る">
+        <span class="bubble" id="bubble"></span>
+        <img id="person-image" alt="人物">
+      </button>
+      <p class="hint">がぞうを タップすると もどるよ</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
 </body>
 </html>
