@@ -27,7 +27,7 @@ let imagesPromise = null;
 
 function loadPhrases() {
   if (!phrasesPromise) {
-    phrasesPromise = fetch("data/phrases.txt")
+    phrasesPromise = fetch("data/phrases.txt", { cache: "no-cache" })
       .then((res) => {
         if (!res.ok) throw new Error("phrases.txt が読み込めませんでした");
         return res.text();
@@ -44,7 +44,7 @@ function loadPhrases() {
 
 function loadImages() {
   if (!imagesPromise) {
-    imagesPromise = fetch("images/manifest.json")
+    imagesPromise = fetch("images/manifest.json", { cache: "no-cache" })
       .then((res) => {
         if (!res.ok) throw new Error("manifest.json が読み込めませんでした");
         return res.json();
