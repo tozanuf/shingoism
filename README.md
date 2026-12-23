@@ -1,2 +1,5 @@
 # shingoism
-A small web app
+
+ちょっとした Web アプリ。
+
+まずは Hello World から。
