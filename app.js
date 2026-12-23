@@ -64,7 +64,7 @@ async function showPerson(kana) {
   // クリックされた文字を先頭に持つ文だけを候補にする
   const candidates = phrases.filter((line) => line.startsWith(kana));
   bubble.textContent =
-    candidates.length > 0 ? pickRandom(candidates) : kana + "…。";
+    candidates.length > 0 ? pickRandom(candidates) : "考え中・・・";
 
   if (images.length > 0) {
     personImage.src = pickRandom(images);
